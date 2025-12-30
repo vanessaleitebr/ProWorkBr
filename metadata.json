@@ -1,0 +1,8 @@
+{
+  "name": "ProWorkBr",
+  "description": "Uma plataforma moderna de conexão entre profissionais qualificados e clientes, com sistema de indicações, avaliações e pagamentos integrados.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
